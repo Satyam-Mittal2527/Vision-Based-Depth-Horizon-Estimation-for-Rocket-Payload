@@ -1,6 +1,6 @@
-# 🚀 Vision-Based Attitude & Depth Estimation System
+#Vision-Based Attitude & Depth Estimation System
 
-## 📌 Project Description
+## Project Description
 
 This repository contains two computer vision models developed for
 real-time onboard experimentation:
@@ -11,16 +11,16 @@ real-time onboard experimentation:
 The system is designed for lightweight embedded vision applications such
 as UAVs, sounding rockets, and autonomous platforms.
 
-⚠️ **Note:** Both models are currently validated on recorded video and
+**Note:** Both models are currently validated on recorded video and
 webcam feeds.\
 They are yet to be tested under real-time rocket launch dynamics and
 high-vibration flight environments.
 
 ------------------------------------------------------------------------
 
-# 1️⃣ Horizon Detection Model
+# 1️.Horizon Detection Model
 
-## 🔍 Overview
+## Overview
 
 This model detects the horizon line from a forward-facing camera feed
 and estimates the roll angle.
@@ -43,7 +43,7 @@ pip install opencv-python numpy
 
 ------------------------------------------------------------------------
 
-## ▶️ Run with Webcam
+##  Run with Webcam
 
 ``` bash
 python horizon_camera_final.py
@@ -53,7 +53,7 @@ Press **Q** to exit.
 
 ------------------------------------------------------------------------
 
-## ▶️ Run with Video File
+##  Run with Video File
 
 Place your test video inside the project folder and rename it:
 
@@ -70,9 +70,9 @@ FPS.
 
 ------------------------------------------------------------------------
 
-# 2️⃣ Depth-Pro Model (Monocular Depth Estimation)
+# 2️. Depth-Pro Model (Monocular Depth Estimation)
 
-## 🔍 Overview
+##  Overview
 
 This model estimates scene depth from a single RGB frame using the
 Depth-Pro neural network.
@@ -98,7 +98,7 @@ NVIDIA GPU required
 
 ------------------------------------------------------------------------
 
-## ▶️ Run Depth-Pro (Webcam)
+##  Run Depth-Pro (Webcam)
 
 ``` bash
 python depth_estimation.py
@@ -108,7 +108,7 @@ Press **Q** to exit.
 
 ------------------------------------------------------------------------
 
-# 📂 Recommended Folder Structure
+#  Recommended Folder Structure
 
     project_folder/
     │
@@ -120,7 +120,7 @@ Press **Q** to exit.
 
 ------------------------------------------------------------------------
 
-# 🎯 Potential Applications
+#  Potential Applications
 
 -   UAV attitude stabilization
 -   Vision-based navigation
@@ -131,7 +131,7 @@ Press **Q** to exit.
 
 ------------------------------------------------------------------------
 
-# ⚠️ Experimental Status
+#  Experimental Status
 
 Both models have been validated in controlled environments using: -
 Webcam feeds - Recorded video data
@@ -148,7 +148,7 @@ Future validation under flight conditions is planned.
 
 ------------------------------------------------------------------------
 
-# 👨‍💻 Development Purpose
+#  Development Purpose
 
 Developed as part of experimental onboard vision research for autonomous
 aerospace systems and real-time embedded computer vision
